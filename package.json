@@ -1,0 +1,8 @@
+{
+  "name": "jenkins-nodejs-project",
+  "version": "1.0.0",
+  "main": "app.js",
+  "script":  {
+    "start": "node app.js"
+  }
+}
